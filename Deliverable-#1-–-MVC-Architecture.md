@@ -25,5 +25,7 @@ In summary, CABA Pro not only digitizes the management of basketball officiating
 
 ## Level 3 – Component Diagram:
 
+<img width="711" height="1051" alt="CABA Pro - C4 Diagrams -Component Diagram drawio" src="https://github.com/user-attachments/assets/16af998e-8a72-45a2-92ea-80d65b0f5a20" />
+
 ## Level 4 – Code (Domain Class Diagram):
 
