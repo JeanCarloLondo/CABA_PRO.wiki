@@ -1,6 +1,17 @@
 # Team logo
+---
 
 # Final verbal model
+
+CABA Pro is a comprehensive web-based system designed to transform and optimize the operational management of the CABA Basketball Association. Currently, tasks such as referee management, game scheduling, and payment processing are handled manually through scattered tools like spreadsheets, WhatsApp groups, and phone calls. This leads to disorganization, frequent errors, and a lack of traceability.
+
+The goal of CABA Pro is to centralize all referee-related information and automate the organization's critical processes. The system will allow the Administrator to create detailed referee profiles, schedule games, assign specific roles (such as lead referee, scorer, or timekeeper), and track the status of each assignment in real time. On the other hand, the Referee will be able to view their assignments, accept or reject them through the platform, ensuring clear and centralized communication.
+
+Additionally, the system will support defining tariffs by referee level and tournament, and it will generate automatic pre-liquidation reports to simplify financial processes. This solution brings multiple benefits: improved operational efficiency, reduced human error, greater transparency, and streamlined communication among all participants.
+
+In summary, CABA Pro not only digitizes the management of basketball officiating but elevates it to a new level of organization, reliability, and professionalism.
+
+---
 
 # C4 Model (Context, Containers, Components and Code)
 
