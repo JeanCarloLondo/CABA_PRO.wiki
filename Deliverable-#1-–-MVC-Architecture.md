@@ -1,4 +1,5 @@
 # Team logo
+<img width="1441" height="720" alt="logoteam" src="https://github.com/user-attachments/assets/6ca074ac-90f3-4b47-adcf-36228e915c66" />
 ---
 
 # Final verbal model
