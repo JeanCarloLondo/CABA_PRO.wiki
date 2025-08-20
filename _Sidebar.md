@@ -2,4 +2,6 @@
 # **Deliverables**
 
 1. [Deliverable #1 – MVC Architecture](https://github.com/JeanCarloLondo/CABA_PRO/wiki/Deliverable-%231-%E2%80%93-MVC-Architecture)
+
+2. [Programming Style Guide - Team #5](https://github.com/JeanCarloLondo/CABA_PRO/wiki/Programming-Style-Guide-%E2%80%90-Team-%235)
 ****
