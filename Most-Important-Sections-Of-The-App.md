@@ -74,3 +74,92 @@ Retrieves the referee by their id, loads their personal information, and lists a
 - POST /referee/dashboard/{id}/update → Update referee profile information (email and phone number).
 
 <img width="1911" height="911" alt="image" src="https://github.com/user-attachments/assets/c502a331-9f61-40b9-afbc-1e56768558ac" />
+
+----
+
+## Tournament Management
+
+**Description:**
+
+This section allows Administrators to manage tournaments (create, edit, list, delete). Each tournament can later have referees assigned to it.
+
+**Route:**
+
+http://localhost:8080/admin/tournaments
+
+**Class and starting method:**
+
+- Class: TournamentController
+
+- Method (List):
+
+@GetMapping
+public String list(@ModelAttribute("success") String success,
+                   @ModelAttribute("error") String error,
+                   Model model)
+
+
+- Loads all tournaments from the database.
+
+- Passes success/error flash messages when necessary.
+
+- Returns the admin/tournaments/list template.
+
+**Additional functionalities:**
+
+**Create tournament:**
+
+- GET /admin/tournaments/new → Form for a new tournament.
+
+- POST /admin/tournaments → Create tournament in DB.
+
+**Edit tournament:**
+
+- GET /admin/tournaments/{id}/edit → Form for editing tournament.
+
+- POST /admin/tournaments/{id} → Update tournament.
+
+- Delete tournament:
+
+- POST /admin/tournaments/{id}/delete → Delete tournament.
+
+<img width="1901" height="569" alt="image" src="https://github.com/user-attachments/assets/67fef765-d4fa-49b3-8732-ad9266b5e3bc" />
+
+----
+## Tournament Referee Assignment
+
+**Description:**
+
+This section allows administrators to assign referees to a tournament or remove them.
+
+**Route:**
+
+http://localhost:8080/admin/tournaments/{id}/referees
+
+**Class and starting method:**
+
+- Class: TournamentController
+
+**Method (Referees):**
+
+@GetMapping("/{id}/referees")
+public String referees(@PathVariable Long id, Model model)
+
+- Retrieves tournament details.
+
+- Retrieves assigned referees and available referee candidates.
+
+- Returns the admin/tournaments/referees template.
+
+**Additional functionalities:**
+
+- Add referee:
+
+- POST /admin/tournaments/{id}/referees/add → Assign a referee to the tournament.
+
+- Remove referee:
+
+- POST /admin/tournaments/{id}/referees/{refId}/remove → Remove a referee from the tournament.
+
+<img width="1862" height="505" alt="image" src="https://github.com/user-attachments/assets/f79277da-6ab7-4b17-a28a-8689bd50c5f7" />
+
