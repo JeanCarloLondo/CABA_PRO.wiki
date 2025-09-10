@@ -80,3 +80,53 @@ public void exportPdf(Long refereeId, YearMonth period, HttpServletResponse resp
 
 <img width="1903" height="511" alt="image" src="https://github.com/user-attachments/assets/5190508b-72dd-453f-abd3-795ccc37f3b7" />
 <img width="977" height="399" alt="image" src="https://github.com/user-attachments/assets/c4bfb281-6595-4431-8883-ee60a3fefc82" />
+
+---
+## 3. Referee & Tournament Statistics (Interesting Functionality)
+
+**Description:**
+
+The Statistics module provides administrators with a real-time overview of the system’s activity. Instead of only showing stored records, it analyzes and summarizes data to reveal patterns and performance indicators.
+
+Specifically, it shows:
+
+- Scheduled vs. Completed matches (activity overview).
+
+- Top-5 referees of the month (based on the number of matches officiated).
+
+- Active tournaments (with matches scheduled for the future).
+
+This functionality goes beyond CRUD by giving business intelligence to the admin — helping with performance tracking, referee workload distribution, and tournament monitoring.
+
+**Route:**
+
+http://localhost:8080/admin/statistics
+
+**Class and starting method:**
+
+- Class: AdminDashboardController
+
+Method:
+
+@GetMapping("/statistics")
+public String statistics(Model model)
+
+- Aggregates and processes match, referee, and tournament data to compute statistics.
+
+- Prepares DTOs like TopRefRow for easy rendering in the view.
+
+**Why it’s interesting:**
+
+- Provides KPIs (key performance indicators) to administrators.
+
+- Introduces data aggregation and filtering by date ranges (current month, future tournaments).
+
+- Enhances decision-making:
+
+- Identifying referees with the highest activity.
+
+- Monitoring how many matches are yet to be played vs. already completed.
+
+- Detecting ongoing tournaments.
+
+- Shifts the system from data storage to data analysis.
