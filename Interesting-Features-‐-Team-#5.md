@@ -130,3 +130,23 @@ public String statistics(Model model)
 - Detecting ongoing tournaments.
 
 - Shifts the system from data storage to data analysis.
+
+<img width="1903" height="779" alt="image" src="https://github.com/user-attachments/assets/a2ebee6e-8d13-4027-9f26-001abd57427c" />
+
+---
+
+## 4. Search Referees by Email
+
+**Description:**
+
+The system allows administrators to quickly find referees by typing part or all of their email address in a search bar. This functionality improves usability when the referee list becomes large, avoiding manual scrolling.
+
+**Why It’s Interesting**
+
+Unlike standard CRUD operations, this feature improves data accessibility and administrator productivity. By supporting partial and case-insensitive matches, it provides a more intuitive experience for users who may not remember exact referee emails. This goes beyond basic list display and demonstrates attention to usability in real-world scenarios.
+
+Status: Implemented and tested at endpoint
+
+**http://localhost:8080/admin/referees?q=<email>**
+
+<img width="1904" height="444" alt="image" src="https://github.com/user-attachments/assets/cdce393e-a457-4eb1-b557-6a30dba10763" />
