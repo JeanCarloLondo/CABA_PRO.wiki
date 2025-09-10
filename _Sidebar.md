@@ -6,4 +6,6 @@
 2. [Programming Style Guide - Team #5](https://github.com/JeanCarloLondo/CABA_PRO/wiki/Programming-Style-Guide-%E2%80%90-Team-%235)
 
 3. [Programming Rules - Team #5](https://github.com/JeanCarloLondo/CABA_PRO/wiki/Programming-Rules-%E2%80%90-Team-%235)
+
+4. [Most Important Sections Of The App](https://github.com/JeanCarloLondo/CABA_PRO/wiki/Most-Important-Sections-Of-The-App)
 ****
